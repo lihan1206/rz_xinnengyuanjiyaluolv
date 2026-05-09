@@ -1,0 +1,11 @@
+.git
+.gitignore
+node_modules
+dist
+build
+__pycache__
+.venv
+.idea
+.vscode
+*.log
+mb2.docx

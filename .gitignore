@@ -1,0 +1,12 @@
+node_modules
+dist
+build
+.idea
+.vscode
+__pycache__
+.venv
+.DS_Store
+*.log
+*.pyc
+backend/data/images
+backend/data/temp
